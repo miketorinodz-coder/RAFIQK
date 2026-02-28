@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>رفيقك الإسلامي</title>
+    <style>
+        /* إزالة كل الهوامش والحواف */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* منع أي تمرير خارجي */
+            background-color: #ffffff;
+        }
+        
+        .fullscreen-iframe {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <iframe 
+        class="fullscreen-iframe"
+        src="https://rafiqk-dz.lovable.app"
+        title="رفيقك الإسلامي"
+        allow="geolocation *; microphone *; camera *"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads allow-storage-access-by-user-activation"
+        loading="lazy"
+        importance="high"
+    ></iframe>
+    
+    <!-- كود بسيط لطلب ملء الشاشة (اختياري) -->
+    <script>
+        // محاولة جعل الصفحة تفتح بملء الشاشة تلقائياً
+        document.addEventListener('DOMContentLoaded', function() {
+            // ننتظر قليلاً ثم نحاول تفعيل ملء الشاشة
+            setTimeout(function() {
+                const element = document.documentElement;
+                
+                // طلب ملء الشاشة (بعض المتصفحات تطلب تفاعل المستخدم أولاً)
+                if (element.requestFullscreen) {
+                    // لن نطلبها تلقائياً لأن المتصفحات تمنعها، لكن الكود جاهز
+                    // يمكن للمستخدم الضغط على زر في الهاتف للتوسيع
+                }
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
